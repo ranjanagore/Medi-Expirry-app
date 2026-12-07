@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MediCheck Results</title><link rel="stylesheet" href="{{url_for('static',filename='style.css')}}"></head><body>
+<header class="hero compact"><div class="wrap"><h1>💊 MediCheck Results</h1><p>Preliminary information summary</p></div></header>
+<main class="wrap"><section class="card"><div class="status warning">{{verification}}</div><p>{{verification_message}}</p>
+<h2>{{medicine.name}}</h2><div class="detail-grid">
+<div><span>Generic name</span><strong>{{medicine.generic}}</strong></div><div><span>Category</span><strong>{{medicine.category}}</strong></div>
+<div><span>Batch number entered</span><strong>{{batch or "Not provided"}}</strong></div></div>
+<h3>Common use</h3><p>{{medicine.common_use}}</p><h3>Safety information</h3><p>{{medicine.safety}}</p></section>
+<section class="card"><h2>Expiry date check</h2><div class="status {% if expiry_status == 'EXPIRED' %}danger{% elif expiry_status == 'EXPIRING SOON' %}warning{% else %}ok{% endif %}">{{expiry_status}}</div>
+<p>{{expiry_message}}</p><p class="hint">Based only on the date entered manually; not extracted or verified from the photograph.</p></section>
+{% if image_result %}<section class="card"><h2>Image screening</h2>
+{% if image_result.valid %}<div class="status ok">Image file readable</div><div class="detail-grid">
+<div><span>Dimensions</span><strong>{{image_result.width}} × {{image_result.height}}</strong></div>
+<div><span>Brightness indicator</span><strong>{{image_result.brightness}}</strong></div>
+<div><span>Contrast indicator</span><strong>{{image_result.contrast}}</strong></div></div>
+{% else %}<div class="status danger">Image could not be read</div>{% endif %}
+<p>{{image_result.note}}</p><p class="hint">Image properties are not counterfeit-detection signals.</p></section>{% endif %}
+<a class="button" href="{{url_for('index')}}">Check another medicine</a></main>
+<footer>MediCheck · Verify medicines with a registered pharmacist</footer></body></html>

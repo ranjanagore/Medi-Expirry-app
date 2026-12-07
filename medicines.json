@@ -1,0 +1,387 @@
+[
+  {
+    "name": "Paracetamol 500 mg",
+    "generic": "Paracetamol",
+    "category": "Analgesic / antipyretic",
+    "common_use": "Temporary relief of mild pain and fever.",
+    "safety": "Check the leaflet and ask a pharmacist, especially with liver disease or other medicines. Avoid duplicate paracetamol products."
+  },
+  {
+    "name": "Cetirizine 10 mg",
+    "generic": "Cetirizine",
+    "category": "Antihistamine",
+    "common_use": "Relief of allergy symptoms such as sneezing and itching.",
+    "safety": "May cause drowsiness. Ask a healthcare professional about use in children, pregnancy or kidney disease."
+  },
+  {
+    "name": "ORS Sachet",
+    "generic": "Oral rehydration salts",
+    "category": "Rehydration product",
+    "common_use": "Helps replace fluids and salts lost through diarrhoea or vomiting.",
+    "safety": "Prepare exactly as instructed. Seek care for severe dehydration or persistent symptoms."
+  },
+  {
+    "name": "Amoxicillin 500 mg",
+    "generic": "Amoxicillin",
+    "category": "Prescription antibiotic",
+    "common_use": "Used for certain bacterial infections when prescribed.",
+    "safety": "Prescription medicine. Use only when prescribed; check for penicillin allergy."
+  },
+  {
+    "name": "Azithromycin 500 mg",
+    "generic": "Azithromycin",
+    "category": "Prescription antibiotic",
+    "common_use": "Used for selected bacterial infections when prescribed.",
+    "safety": "Prescription medicine. Do not self-medicate; discuss heart rhythm conditions and interactions."
+  },
+  {
+    "name": "Ibuprofen 200 mg",
+    "generic": "Ibuprofen",
+    "category": "NSAID pain reliever",
+    "common_use": "Relief of pain, inflammation and fever in suitable patients.",
+    "safety": "May cause stomach bleeding or kidney problems. Ask a clinician if pregnant or with ulcers, kidney or heart disease."
+  },
+  {
+    "name": "Metformin 500 mg",
+    "generic": "Metformin",
+    "category": "Prescription antidiabetic",
+    "common_use": "Used with diet and activity to manage type 2 diabetes.",
+    "safety": "Prescription medicine. Do not change dose without your clinician."
+  },
+  {
+    "name": "Amlodipine 5 mg",
+    "generic": "Amlodipine",
+    "category": "Prescription antihypertensive",
+    "common_use": "Used to manage high blood pressure and some types of angina.",
+    "safety": "Prescription medicine. Do not stop or change dose without medical advice."
+  },
+  {
+    "name": "Pantoprazole 40 mg",
+    "generic": "Pantoprazole",
+    "category": "Acid-reducing medicine",
+    "common_use": "Used for certain acid-related stomach conditions.",
+    "safety": "Use according to clinician or package directions. Seek review for persistent or severe symptoms."
+  },
+  {
+    "name": "Vitamin C 500 mg",
+    "generic": "Ascorbic acid",
+    "category": "Vitamin supplement",
+    "common_use": "Vitamin C supplement when dietary intake is insufficient.",
+    "safety": "Supplements are not substitutes for a balanced diet. High intake may not suit people with kidney-stone risk."
+  },
+  {
+    "name": "Paracetamol 500 mg - Demo Catalogue Variant 1",
+    "generic": "Paracetamol",
+    "category": "Analgesic / antipyretic",
+    "common_use": "Temporary relief of mild pain and fever.",
+    "safety": "Check the leaflet and ask a pharmacist, especially with liver disease or other medicines. Avoid duplicate paracetamol products."
+  },
+  {
+    "name": "Cetirizine 10 mg - Demo Catalogue Variant 1",
+    "generic": "Cetirizine",
+    "category": "Antihistamine",
+    "common_use": "Relief of allergy symptoms such as sneezing and itching.",
+    "safety": "May cause drowsiness. Ask a healthcare professional about use in children, pregnancy or kidney disease."
+  },
+  {
+    "name": "ORS Sachet - Demo Catalogue Variant 1",
+    "generic": "Oral rehydration salts",
+    "category": "Rehydration product",
+    "common_use": "Helps replace fluids and salts lost through diarrhoea or vomiting.",
+    "safety": "Prepare exactly as instructed. Seek care for severe dehydration or persistent symptoms."
+  },
+  {
+    "name": "Amoxicillin 500 mg - Demo Catalogue Variant 1",
+    "generic": "Amoxicillin",
+    "category": "Prescription antibiotic",
+    "common_use": "Used for certain bacterial infections when prescribed.",
+    "safety": "Prescription medicine. Use only when prescribed; check for penicillin allergy."
+  },
+  {
+    "name": "Azithromycin 500 mg - Demo Catalogue Variant 1",
+    "generic": "Azithromycin",
+    "category": "Prescription antibiotic",
+    "common_use": "Used for selected bacterial infections when prescribed.",
+    "safety": "Prescription medicine. Do not self-medicate; discuss heart rhythm conditions and interactions."
+  },
+  {
+    "name": "Ibuprofen 200 mg - Demo Catalogue Variant 1",
+    "generic": "Ibuprofen",
+    "category": "NSAID pain reliever",
+    "common_use": "Relief of pain, inflammation and fever in suitable patients.",
+    "safety": "May cause stomach bleeding or kidney problems. Ask a clinician if pregnant or with ulcers, kidney or heart disease."
+  },
+  {
+    "name": "Metformin 500 mg - Demo Catalogue Variant 1",
+    "generic": "Metformin",
+    "category": "Prescription antidiabetic",
+    "common_use": "Used with diet and activity to manage type 2 diabetes.",
+    "safety": "Prescription medicine. Do not change dose without your clinician."
+  },
+  {
+    "name": "Amlodipine 5 mg - Demo Catalogue Variant 1",
+    "generic": "Amlodipine",
+    "category": "Prescription antihypertensive",
+    "common_use": "Used to manage high blood pressure and some types of angina.",
+    "safety": "Prescription medicine. Do not stop or change dose without medical advice."
+  },
+  {
+    "name": "Pantoprazole 40 mg - Demo Catalogue Variant 1",
+    "generic": "Pantoprazole",
+    "category": "Acid-reducing medicine",
+    "common_use": "Used for certain acid-related stomach conditions.",
+    "safety": "Use according to clinician or package directions. Seek review for persistent or severe symptoms."
+  },
+  {
+    "name": "Vitamin C 500 mg - Demo Catalogue Variant 1",
+    "generic": "Ascorbic acid",
+    "category": "Vitamin supplement",
+    "common_use": "Vitamin C supplement when dietary intake is insufficient.",
+    "safety": "Supplements are not substitutes for a balanced diet. High intake may not suit people with kidney-stone risk."
+  },
+  {
+    "name": "Paracetamol 500 mg - Demo Catalogue Variant 2",
+    "generic": "Paracetamol",
+    "category": "Analgesic / antipyretic",
+    "common_use": "Temporary relief of mild pain and fever.",
+    "safety": "Check the leaflet and ask a pharmacist, especially with liver disease or other medicines. Avoid duplicate paracetamol products."
+  },
+  {
+    "name": "Cetirizine 10 mg - Demo Catalogue Variant 2",
+    "generic": "Cetirizine",
+    "category": "Antihistamine",
+    "common_use": "Relief of allergy symptoms such as sneezing and itching.",
+    "safety": "May cause drowsiness. Ask a healthcare professional about use in children, pregnancy or kidney disease."
+  },
+  {
+    "name": "ORS Sachet - Demo Catalogue Variant 2",
+    "generic": "Oral rehydration salts",
+    "category": "Rehydration product",
+    "common_use": "Helps replace fluids and salts lost through diarrhoea or vomiting.",
+    "safety": "Prepare exactly as instructed. Seek care for severe dehydration or persistent symptoms."
+  },
+  {
+    "name": "Amoxicillin 500 mg - Demo Catalogue Variant 2",
+    "generic": "Amoxicillin",
+    "category": "Prescription antibiotic",
+    "common_use": "Used for certain bacterial infections when prescribed.",
+    "safety": "Prescription medicine. Use only when prescribed; check for penicillin allergy."
+  },
+  {
+    "name": "Azithromycin 500 mg - Demo Catalogue Variant 2",
+    "generic": "Azithromycin",
+    "category": "Prescription antibiotic",
+    "common_use": "Used for selected bacterial infections when prescribed.",
+    "safety": "Prescription medicine. Do not self-medicate; discuss heart rhythm conditions and interactions."
+  },
+  {
+    "name": "Ibuprofen 200 mg - Demo Catalogue Variant 2",
+    "generic": "Ibuprofen",
+    "category": "NSAID pain reliever",
+    "common_use": "Relief of pain, inflammation and fever in suitable patients.",
+    "safety": "May cause stomach bleeding or kidney problems. Ask a clinician if pregnant or with ulcers, kidney or heart disease."
+  },
+  {
+    "name": "Metformin 500 mg - Demo Catalogue Variant 2",
+    "generic": "Metformin",
+    "category": "Prescription antidiabetic",
+    "common_use": "Used with diet and activity to manage type 2 diabetes.",
+    "safety": "Prescription medicine. Do not change dose without your clinician."
+  },
+  {
+    "name": "Amlodipine 5 mg - Demo Catalogue Variant 2",
+    "generic": "Amlodipine",
+    "category": "Prescription antihypertensive",
+    "common_use": "Used to manage high blood pressure and some types of angina.",
+    "safety": "Prescription medicine. Do not stop or change dose without medical advice."
+  },
+  {
+    "name": "Pantoprazole 40 mg - Demo Catalogue Variant 2",
+    "generic": "Pantoprazole",
+    "category": "Acid-reducing medicine",
+    "common_use": "Used for certain acid-related stomach conditions.",
+    "safety": "Use according to clinician or package directions. Seek review for persistent or severe symptoms."
+  },
+  {
+    "name": "Vitamin C 500 mg - Demo Catalogue Variant 2",
+    "generic": "Ascorbic acid",
+    "category": "Vitamin supplement",
+    "common_use": "Vitamin C supplement when dietary intake is insufficient.",
+    "safety": "Supplements are not substitutes for a balanced diet. High intake may not suit people with kidney-stone risk."
+  },
+  {
+    "name": "Paracetamol 500 mg - Demo Catalogue Variant 3",
+    "generic": "Paracetamol",
+    "category": "Analgesic / antipyretic",
+    "common_use": "Temporary relief of mild pain and fever.",
+    "safety": "Check the leaflet and ask a pharmacist, especially with liver disease or other medicines. Avoid duplicate paracetamol products."
+  },
+  {
+    "name": "Cetirizine 10 mg - Demo Catalogue Variant 3",
+    "generic": "Cetirizine",
+    "category": "Antihistamine",
+    "common_use": "Relief of allergy symptoms such as sneezing and itching.",
+    "safety": "May cause drowsiness. Ask a healthcare professional about use in children, pregnancy or kidney disease."
+  },
+  {
+    "name": "ORS Sachet - Demo Catalogue Variant 3",
+    "generic": "Oral rehydration salts",
+    "category": "Rehydration product",
+    "common_use": "Helps replace fluids and salts lost through diarrhoea or vomiting.",
+    "safety": "Prepare exactly as instructed. Seek care for severe dehydration or persistent symptoms."
+  },
+  {
+    "name": "Amoxicillin 500 mg - Demo Catalogue Variant 3",
+    "generic": "Amoxicillin",
+    "category": "Prescription antibiotic",
+    "common_use": "Used for certain bacterial infections when prescribed.",
+    "safety": "Prescription medicine. Use only when prescribed; check for penicillin allergy."
+  },
+  {
+    "name": "Azithromycin 500 mg - Demo Catalogue Variant 3",
+    "generic": "Azithromycin",
+    "category": "Prescription antibiotic",
+    "common_use": "Used for selected bacterial infections when prescribed.",
+    "safety": "Prescription medicine. Do not self-medicate; discuss heart rhythm conditions and interactions."
+  },
+  {
+    "name": "Ibuprofen 200 mg - Demo Catalogue Variant 3",
+    "generic": "Ibuprofen",
+    "category": "NSAID pain reliever",
+    "common_use": "Relief of pain, inflammation and fever in suitable patients.",
+    "safety": "May cause stomach bleeding or kidney problems. Ask a clinician if pregnant or with ulcers, kidney or heart disease."
+  },
+  {
+    "name": "Metformin 500 mg - Demo Catalogue Variant 3",
+    "generic": "Metformin",
+    "category": "Prescription antidiabetic",
+    "common_use": "Used with diet and activity to manage type 2 diabetes.",
+    "safety": "Prescription medicine. Do not change dose without your clinician."
+  },
+  {
+    "name": "Amlodipine 5 mg - Demo Catalogue Variant 3",
+    "generic": "Amlodipine",
+    "category": "Prescription antihypertensive",
+    "common_use": "Used to manage high blood pressure and some types of angina.",
+    "safety": "Prescription medicine. Do not stop or change dose without medical advice."
+  },
+  {
+    "name": "Pantoprazole 40 mg - Demo Catalogue Variant 3",
+    "generic": "Pantoprazole",
+    "category": "Acid-reducing medicine",
+    "common_use": "Used for certain acid-related stomach conditions.",
+    "safety": "Use according to clinician or package directions. Seek review for persistent or severe symptoms."
+  },
+  {
+    "name": "Vitamin C 500 mg - Demo Catalogue Variant 3",
+    "generic": "Ascorbic acid",
+    "category": "Vitamin supplement",
+    "common_use": "Vitamin C supplement when dietary intake is insufficient.",
+    "safety": "Supplements are not substitutes for a balanced diet. High intake may not suit people with kidney-stone risk."
+  },
+  {
+    "name": "Paracetamol 500 mg - Demo Catalogue Variant 4",
+    "generic": "Paracetamol",
+    "category": "Analgesic / antipyretic",
+    "common_use": "Temporary relief of mild pain and fever.",
+    "safety": "Check the leaflet and ask a pharmacist, especially with liver disease or other medicines. Avoid duplicate paracetamol products."
+  },
+  {
+    "name": "Cetirizine 10 mg - Demo Catalogue Variant 4",
+    "generic": "Cetirizine",
+    "category": "Antihistamine",
+    "common_use": "Relief of allergy symptoms such as sneezing and itching.",
+    "safety": "May cause drowsiness. Ask a healthcare professional about use in children, pregnancy or kidney disease."
+  },
+  {
+    "name": "ORS Sachet - Demo Catalogue Variant 4",
+    "generic": "Oral rehydration salts",
+    "category": "Rehydration product",
+    "common_use": "Helps replace fluids and salts lost through diarrhoea or vomiting.",
+    "safety": "Prepare exactly as instructed. Seek care for severe dehydration or persistent symptoms."
+  },
+  {
+    "name": "Amoxicillin 500 mg - Demo Catalogue Variant 4",
+    "generic": "Amoxicillin",
+    "category": "Prescription antibiotic",
+    "common_use": "Used for certain bacterial infections when prescribed.",
+    "safety": "Prescription medicine. Use only when prescribed; check for penicillin allergy."
+  },
+  {
+    "name": "Azithromycin 500 mg - Demo Catalogue Variant 4",
+    "generic": "Azithromycin",
+    "category": "Prescription antibiotic",
+    "common_use": "Used for selected bacterial infections when prescribed.",
+    "safety": "Prescription medicine. Do not self-medicate; discuss heart rhythm conditions and interactions."
+  },
+  {
+    "name": "Ibuprofen 200 mg - Demo Catalogue Variant 4",
+    "generic": "Ibuprofen",
+    "category": "NSAID pain reliever",
+    "common_use": "Relief of pain, inflammation and fever in suitable patients.",
+    "safety": "May cause stomach bleeding or kidney problems. Ask a clinician if pregnant or with ulcers, kidney or heart disease."
+  },
+  {
+    "name": "Metformin 500 mg - Demo Catalogue Variant 4",
+    "generic": "Metformin",
+    "category": "Prescription antidiabetic",
+    "common_use": "Used with diet and activity to manage type 2 diabetes.",
+    "safety": "Prescription medicine. Do not change dose without your clinician."
+  },
+  {
+    "name": "Amlodipine 5 mg - Demo Catalogue Variant 4",
+    "generic": "Amlodipine",
+    "category": "Prescription antihypertensive",
+    "common_use": "Used to manage high blood pressure and some types of angina.",
+    "safety": "Prescription medicine. Do not stop or change dose without medical advice."
+  },
+  {
+    "name": "Pantoprazole 40 mg - Demo Catalogue Variant 4",
+    "generic": "Pantoprazole",
+    "category": "Acid-reducing medicine",
+    "common_use": "Used for certain acid-related stomach conditions.",
+    "safety": "Use according to clinician or package directions. Seek review for persistent or severe symptoms."
+  },
+  {
+    "name": "Vitamin C 500 mg - Demo Catalogue Variant 4",
+    "generic": "Ascorbic acid",
+    "category": "Vitamin supplement",
+    "common_use": "Vitamin C supplement when dietary intake is insufficient.",
+    "safety": "Supplements are not substitutes for a balanced diet. High intake may not suit people with kidney-stone risk."
+  },
+  {
+    "name": "Paracetamol 500 mg - Demo Catalogue Variant 5",
+    "generic": "Paracetamol",
+    "category": "Analgesic / antipyretic",
+    "common_use": "Temporary relief of mild pain and fever.",
+    "safety": "Check the leaflet and ask a pharmacist, especially with liver disease or other medicines. Avoid duplicate paracetamol products."
+  },
+  {
+    "name": "Cetirizine 10 mg - Demo Catalogue Variant 5",
+    "generic": "Cetirizine",
+    "category": "Antihistamine",
+    "common_use": "Relief of allergy symptoms such as sneezing and itching.",
+    "safety": "May cause drowsiness. Ask a healthcare professional about use in children, pregnancy or kidney disease."
+  },
+  {
+    "name": "ORS Sachet - Demo Catalogue Variant 5",
+    "generic": "Oral rehydration salts",
+    "category": "Rehydration product",
+    "common_use": "Helps replace fluids and salts lost through diarrhoea or vomiting.",
+    "safety": "Prepare exactly as instructed. Seek care for severe dehydration or persistent symptoms."
+  },
+  {
+    "name": "Amoxicillin 500 mg - Demo Catalogue Variant 5",
+    "generic": "Amoxicillin",
+    "category": "Prescription antibiotic",
+    "common_use": "Used for certain bacterial infections when prescribed.",
+    "safety": "Prescription medicine. Use only when prescribed; check for penicillin allergy."
+  },
+  {
+    "name": "Azithromycin 500 mg - Demo Catalogue Variant 5",
+    "generic": "Azithromycin",
+    "category": "Prescription antibiotic",
+    "common_use": "Used for selected bacterial infections when prescribed.",
+    "safety": "Prescription medicine. Do not self-medicate; discuss heart rhythm conditions and interactions."
+  }
+]

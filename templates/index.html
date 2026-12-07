@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MediCheck | Medicine Information Assistant</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body>
+<header class="hero"><div class="wrap"><div class="eyebrow">HEALTH · DIGITAL SAFETY · EDUCATIONAL PROTOTYPE</div>
+<h1>💊 MediCheck</h1><p>Medicine information, package screening and expiry awareness</p>
+<span class="pill">Python Flask · Pillow · SQLite · Demo medicine catalogue</span></div></header>
+<main class="wrap">
+{% with messages = get_flashed_messages(with_categories=true) %}{% for category,message in messages %}<div class="alert {{category}}">{{message}}</div>{% endfor %}{% endwith %}
+<section class="card"><h2>Check a medicine package</h2>
+<p class="muted">Enter the medicine details printed on the strip or carton. You may upload a clear photograph.</p>
+<form action="{{url_for('check')}}" method="post" enctype="multipart/form-data">
+<div class="form-grid">
+<label>Medicine name / generic name<input name="medicine_name" placeholder="e.g. Paracetamol 500 mg" required></label>
+<label>Batch / lot number<input name="batch_number" placeholder="Printed batch number"></label>
+<label>Expiry date<input type="date" name="expiry_date"></label>
+<label>Package photograph<input type="file" name="medicine_image" accept=".jpg,.jpeg,.png,.webp,image/*"></label>
+</div><p class="hint">Image limit: 5 MB. Keep medicine name, batch and expiry text in focus.</p>
+<button type="submit">Check medicine details</button></form></section>
+<section class="grid-two">
+<article class="card"><h2>What MediCheck checks</h2><ul>
+<li>Name matching against {{medicine_count}} demonstration catalogue entries</li>
+<li>Expiry alert using the date entered by the user</li><li>Basic image readability and dimensions</li>
+<li>General medicine information and pharmacist guidance</li></ul></article>
+<article class="card"><h2>Report a suspicious package</h2>
+<form action="{{url_for('report')}}" method="post">
+<label>Medicine name<input name="medicine_name"></label><label>Batch number<input name="batch_number"></label>
+<label>Reason for concern<textarea name="reason" rows="3" required placeholder="Describe unusual printing, broken seal, missing details, etc."></textarea></label>
+<label>Contact (optional)<input name="contact"></label><button class="secondary" type="submit">Save demo report</button></form>
+<p class="hint">Saved only to the local SQLite database; no external authority is contacted.</p></article></section>
+<section class="notice"><b>Important:</b> This prototype cannot determine whether a medicine is genuine, safe for a particular person, or suitable for a condition. It does not verify batch numbers with manufacturers, read expiry dates from images, or recommend doses. Do not take, stop or change a medicine based on this app. Ask a registered pharmacist to verify suspicious products.</section>
+</main><footer>MediCheck · Student educational prototype · Not a medical device or official verification service</footer>
+</body></html>
